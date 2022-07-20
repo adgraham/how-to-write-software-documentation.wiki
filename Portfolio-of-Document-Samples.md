@@ -24,3 +24,14 @@ Please see below for more details.
 
 #### Email link example
 For questions about Star Wars, please contact  [grahamshouse1212@gmail.com](mailto:grahamshouse1212@gmail.com).
+
+### Table of Contents (TOC)
+#### TOC syntax
+Create links to the headings - separate spaces in the title with a dash (-).
+# Table of Contents
+1. [My topic Title](#My-topic-title)
+2. [my topic subtitle](#my-topic-subtitle)
+
+#### TOC example
+1. [Title](#Key-Concepts-and-Examples)
+2. [Subtitle](#Explanation-of-Markdown-and-DITA)
