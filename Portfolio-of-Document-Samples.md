@@ -14,3 +14,6 @@ Please see below for more details.
 | Concept | Use to provide conceptual information. "What is this?" |
 | Task | Use to provide instructional information. "How to do this?" |
 | Reference | Use to provide additional information. |
+
+### Images
+![Star Wars is neat! ](https://github.com/adgraham/how-to-write-software-documentation/blob/main/Star%20Wars%20Logo.png)
